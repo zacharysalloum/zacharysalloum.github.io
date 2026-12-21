@@ -16,7 +16,9 @@ spec_strip:
 
 <section class="project" id="about-more" markdown="1">
 
-<p class="tldr">Since I was a kid, I've always enjoyed learning by doing. In engineering, this has meant getting involved in project teams, internships, and personal projects where I've been able to take my ideas from design to prototype. Outside of engineering, it has meant engaging in several different enriching hobbies</p>
+<p class="tldr">I am a second-year Mechanical Engineering student at the University of Michigan with interests in automotive, marine, and aerospace engineering. 
+
+Feel free to get in touch! </p>
 
 <div class="body-grid" markdown="1">
 
