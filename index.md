@@ -2,9 +2,13 @@
 layout: default
 title: Zachary Salloum
 role_line: "Mechanical Engineering Portfolio"
-lede: "I am a junior MechE at the University of Michigan and I love to build.
-      Feel free to get in touch!"
 headshot: /assets/images/ZachHeadshot.jpg
+
+---
+
+
+<div class="dim-divider">About</div>
+
 spec_strip:
   - key: Focus
     value: Powertrain & drivetrain design
@@ -12,9 +16,6 @@ spec_strip:
     value: Siemens NX, Mill, Lathe, MIG/TIG
   - key: Based in
     value: Birmingham, MI
----
-
-<div class="dim-divider">About</div>
 
 <section class="project" id="about-more" markdown="1">
 
