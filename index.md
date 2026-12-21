@@ -6,9 +6,9 @@ headshot: /assets/images/ZachHeadshot.jpg
 
 ---
 
-
 <div class="dim-divider">About</div>
 
+---
 spec_strip:
   - key: Focus
     value: Powertrain & drivetrain design
@@ -16,6 +16,7 @@ spec_strip:
     value: Siemens NX, Mill, Lathe, MIG/TIG
   - key: Based in
     value: Birmingham, MI
+---
 
 <section class="project" id="about-more" markdown="1">
 
