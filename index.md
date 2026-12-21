@@ -7,7 +7,7 @@ spec_strip:
   - key: Focus
     value: Powertrain & drivetrain design
   - key: Tools
-    value: Siemens NX, Mill, Lathe, MIG/TIG
+    value: Mill, Lathe, MIG/TIG, Additive Manufacturing
   - key: Based in
     value: Birmingham, MI
 ---
