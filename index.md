@@ -3,12 +3,6 @@ layout: default
 title: Zachary Salloum
 role_line: "Mechanical Engineering Portfolio"
 headshot: /assets/images/ZachHeadshot.jpg
-
----
-
-<div class="dim-divider">About</div>
-
----
 spec_strip:
   - key: Focus
     value: Powertrain & drivetrain design
@@ -17,6 +11,8 @@ spec_strip:
   - key: Based in
     value: Birmingham, MI
 ---
+
+<div class="dim-divider">About</div>
 
 <section class="project" id="about-more" markdown="1">
 
