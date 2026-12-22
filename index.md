@@ -309,6 +309,7 @@ The final result was a versatile printer that produces quality results and is as
 
 
 <div class="dim-divider">Project 03</div> 
+
 <section class="project" id="prj-03" markdown="1">
 
 
