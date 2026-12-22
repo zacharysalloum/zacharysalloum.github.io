@@ -299,7 +299,12 @@ The final result was a versatile printer that produces quality results and is as
 
 </section>
 
-</div> </section> <div class="dim-divider">Project 03</div> <section class="project" id="prj-03" markdown="1"> <div class="project-head"> <div> <h1 class="project-title">Underwater Inspection ROV</h1> </div> <div class="project-org">University of Michigan ENGR 100</div> </div> <p class="tldr">My five-person team designed, built, and tested a 1:2.5 scale prototype of a remotely operated vehicle (ROV) for inspecting offshore wind turbine platforms in Lake Michigan.</p> <div class="hero-shot"> <img src="/assets/images/rovPrototype.jpg" alt="Labeled ROV prototype"> </div> <div class="stat-row"> <div class="stat"><div class="num">1:2.5</div><div class="label">prototype scale</div></div> <div class="stat"><div class="num">4</div><div class="label">thrusters</div></div> <div class="stat"><div class="num">0.39 m/s</div><div class="label">forward speed</div></div> <div class="stat"><div class="num">40.6 cm</div><div class="label">frame length</div></div> </div>
+
+<div class="dim-divider">Project 03</div> 
+<section class="project" id="prj-03" markdown="1">
+
+
+<section class="project" id="prj-03" markdown="1"> <div class="project-head"> <div> <h1 class="project-title">Underwater Inspection ROV</h1> </div> <div class="project-org">University of Michigan ENGR 100</div> </div> <p class="tldr">My five-person team designed, built, and tested a 1:2.5 scale prototype of a remotely operated vehicle (ROV) for inspecting offshore wind turbine platforms in Lake Michigan.</p> <div class="hero-shot"> <img src="/assets/images/rovPrototype.jpg" alt="Labeled ROV prototype"> </div> <div class="stat-row"> <div class="stat"><div class="num">1:2.5</div><div class="label">prototype scale</div></div> <div class="stat"><div class="num">4</div><div class="label">thrusters</div></div> <div class="stat"><div class="num">0.39 m/s</div><div class="label">forward speed</div></div> <div class="stat"><div class="num">40.6 cm</div><div class="label">frame length</div></div> </div>
 
 The project brief asked for a maneuverable, durable, and quickly deployable ROV to inspect the risers of tension leg platforms, built around a provided semi tether-less electronics payload. Our team focused on making inspection easier for the operator through a unique thruster layout, a tilting camera, and a custom controller.
 
