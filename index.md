@@ -298,3 +298,25 @@ The final result was a versatile printer that produces quality results and is as
 </div>
 
 </section>
+
+</div> </section> <div class="dim-divider">Project 03</div> <section class="project" id="prj-03" markdown="1"> <div class="project-head"> <div> <h1 class="project-title">Underwater Inspection ROV</h1> </div> <div class="project-org">University of Michigan ENGR 100</div> </div> <p class="tldr">My five-person team designed, built, and tested a 1:2.5 scale prototype of a remotely operated vehicle (ROV) for inspecting offshore wind turbine platforms in Lake Michigan.</p> <div class="hero-shot"> <img src="/assets/images/rovPrototype.jpg" alt="Labeled ROV prototype"> </div> <div class="stat-row"> <div class="stat"><div class="num">1:2.5</div><div class="label">prototype scale</div></div> <div class="stat"><div class="num">4</div><div class="label">thrusters</div></div> <div class="stat"><div class="num">0.39 m/s</div><div class="label">forward speed</div></div> <div class="stat"><div class="num">40.6 cm</div><div class="label">frame length</div></div> </div>
+
+The project brief asked for a maneuverable, durable, and quickly deployable ROV to inspect the risers of tension leg platforms, built around a provided semi tether-less electronics payload. Our team focused on making inspection easier for the operator through a unique thruster layout, a tilting camera, and a custom controller.
+
+<div class="body-grid" markdown="1"> <div class="constraints-col" markdown="1"> ### Constraints
+46 × 32 × 32 cm max size
+8.0 kg max system mass
+Slight positive buoyancy
+Movement in all directions
+Provided electronics payload
+</div> <div class="build-col" markdown="1"> ### Designing for inspection
+
+Circling a target usually means backing up, turning, and approaching again. We set out to build an ROV that could orbit a riser instead, with one joystick for driving and the other for inspecting, similar to video game controls.
+
+</div> </div> <div class="build-log"> <div class="log-step"> <figure class="log-photo"> <img src="/assets/images/rovFrame.jpg" alt="Labeled PVC ROV frame"> <figcaption>The PVC frame with 3D printed rear thruster mounts</figcaption> </figure> <div class="log-text"> <h4>Step 01 — Building the frame</h4> <p>We built a rectangular PVC frame for quick construction, durability, and room for every subsystem. Its open structure lets water pass through, and 3D printed mounts hold the rear thrusters. We then tuned pool noodle floats and custom ballast in tank testing until the ROV was slightly positively buoyant and self-righting.</p> </div> </div> <div class="log-step reverse"> <figure class="log-photo"> <img src="/assets/images/rovJoystickMap.jpg" alt="Diagram mapping thruster combinations to joystick directions"> <figcaption>Planned thruster activation for each joystick direction</figcaption> </figure> <div class="log-text"> <h4>Step 02 — Thruster layout</h4> <p>Three horizontal thrusters (two rear ones angled outward at 45°, one in front) and one vertical thruster were meant to give us pure yaw, diagonal motion, and an orbit around a point ahead of the ROV. We bench-tested each thruster on a load cell to decide where each one should go.</p> </div> </div> <div class="log-step"> <figure class="log-photo"> <img src="/assets/images/rovCamera.jpg" alt="Servo-driven camera tilt assembly"> <figcaption>The geared, servo-driven camera mount with protective bumpers</figcaption> </figure> <div class="log-text"> <h4>Step 03 — Tilting camera</h4> <p>A servo tilts the camera through a pair of gears on a custom 3D printed swivel mount. This let us inspect more of each riser without changing depth, which mattered with only one vertical thruster.</p> </div> </div> <div class="log-step reverse"> <figure class="log-photo"> <img src="/assets/images/rovController.jpg" alt="Front of the custom ROV controller"> <figcaption>Our 3D printed controller with octagonal joystick guards</figcaption> </figure> <div class="log-text"> <h4>Step 04 — Custom controller</h4> <p>We designed a handheld controller with two joysticks, rear heave buttons, and a video display. Octagonal joystick guards, refined over four versions, let the driver feel each 45° direction.</p> </div> </div> </div> <div class="gallery-strip"> <img src="/assets/images/rovBallast.jpg" alt="Ballast weights and floats"> <img src="/assets/images/rovControllerRear.jpg" alt="Rear of the controller"> <img src="/assets/images/rovJoystickGuards.jpg" alt="Four versions of the joystick guard"> </div> <div class="conclusion" markdown="1"> ### What I learned
+
+In a simulated riser inspection, the ROV was stable and the tilting camera worked very well, letting us view all parts of the riser. Not everything went to plan. Wiring and code problems kept our custom controller from connecting to the payload, so we drove with a backup controller. The orbit motion also behaved much like pure yaw, and our single vertical thruster made heave slow at 0.13 m/s.
+
+For a full-scale version, we recommended variable-power thrusters, at least two vertical thrusters, and a more compact, hydrodynamic frame.
+
+</div> </section>
