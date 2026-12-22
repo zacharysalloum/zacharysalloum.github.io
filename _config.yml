@@ -9,9 +9,11 @@ email: zachsall7@gmail.com
 nav_links:
   - label: ABOUT
     url: "#about"
-  - label: "PRJ 1 — OUTBOARD"
+  - label: "PRJ 1 — Electric Outboard Motor"
     url: "#prj-1"
-  - label: "PRJ 2 — 3D PRINTER"
+  - label: "PRJ 2 — Custom 3D Printer"
     url: "#prj-2"
+  - label: "PRJ 3 — Underwater ROV"
+    url: "#prj-3"
 
 markdown: kramdown
