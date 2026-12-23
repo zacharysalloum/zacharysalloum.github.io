@@ -7,7 +7,7 @@ spec_strip:
   - key: Focus
     value: Powertrain & drivetrain design
   - key: Tools
-    value: Mill, Lathe, MIG/TIG, Additive Manufacturing
+    value: Mill, Lathe, MIG/TIG, 3D Printing
   - key: Based in
     value: Birmingham, MI
 ---
